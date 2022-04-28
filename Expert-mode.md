@@ -13,13 +13,13 @@ How to use:
 An example (in this case don't buy is without nothing because will be traded only tickers inserted in the buy list, then, even if set stop loss to 12.3%, it won't be respected because the insurance of the exchange will close the position before reaching the value of 12.3% of loss because of the high leverage):
 
 `SETTINGS`<br>
-`AMOUNT PER POSITION = 200`
-`LEVERAGE = 15`
-`STOP LOSS = 12.3`
-`TAKE PROFIT = 65`
-`BUY = avax mir bsw`
-`DON'T BUY = `
-`PRICE RANGE`
+`AMOUNT PER POSITION = 200`<br>
+`LEVERAGE = 15`<br>
+`STOP LOSS = 12.3`<br>
+`TAKE PROFIT = 65`<br>
+`BUY = avax mir bsw`<br>
+`DON'T BUY = `<br>
+`PRICE RANGE`<br>
 
 
 
