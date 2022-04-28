@@ -26,49 +26,41 @@ An example (in this case don't buy is without nothing because will be traded onl
 
 another example (in this case every ticker will be traded, but not FTMUSDT):
 
-SETTINGS
-
-AMOUNT PER POSITION = 30
-
-LEVERAGE = 12
-
-STOP LOSS = 1.3
-
-TAKE PROFIT = 35
-
-BUY = 
-
-DON'T BUY = FTM
-
-PRICE RANGE
-
+`SETTINGS`<br>
+`AMOUNT PER POSITION = 30`<br>
+`LEVERAGE = 12`<br>
+`STOP LOSS = 1.3`<br>
+`TAKE PROFIT = 35`<br>
+`BUY = `<br>
+`DON'T BUY = FTM`<br>
+`PRICE RANGE`<br>
 
 
 under the section PRICE RANGE, set the prices for specific cryptocurrencies (one crypto for each line) to buy only below the specified price and to sell only above the same specified price or another one.
 
-Examples of different use cases:
-Avax 80 - 85
-to buy Avax only if its price is under 80 usdt and to sell it only if its price is over 85 usdt
-Avax 85 - 80
-to buy Avax only if its price is under 85 usdt and to sell it only if its price is over 80 usdt
-Avax 80 -
-to buy Avax only if its price is under 80 usdt and no limits to sell it
-Avax - 85
-to sell Avax only if its price is over 85 usdt and no limits to buy it
-Avax 85
-to buy Avax only if its price is under 85 usdt and to sell it only if its price is over 85 usdt
-Full example with some cryptocurrencies:
-SETTINGS
-AMOUNT PER POSITION = 200
-LEVERAGE = 15
-STOP LOSS = 12.3
-TAKE PROFIT = 65
-BUY = avax mir bsw
-DON'T BUY = 
-PRICE RANGE
-Ftm 0.97 -
-LUNA 85 - 99
-NEARUSDT - 17.9
-btc 39800
-The buy price is always active, so it will buy only if the price goes under the specified threshold.
+Examples of different use cases:<br>
+`Avax 80 - 85`<br>
+to buy Avax only if its price is under 80 usdt and to sell it only if its price is over 85 usdt<br>
+`Avax 85 - 80`<br>
+to buy Avax only if its price is under 85 usdt and to sell it only if its price is over 80 usdt<br>
+`Avax 80 -`<br>
+to buy Avax only if its price is under 80 usdt and no limits to sell it<br>
+`Avax - 85`<br>
+to sell Avax only if its price is over 85 usdt and no limits to buy it<br>
+`Avax 85`<br>
+to buy Avax only if its price is under 85 usdt and to sell it only if its price is over 85 usdt<br>
+Full example with some cryptocurrencies:<br>
+`SETTINGS`<br>
+`AMOUNT PER POSITION = 200`<br>
+`LEVERAGE = 15`<br>
+`STOP LOSS = 12.3`<br>
+`TAKE PROFIT = 65`<br>
+`BUY = avax mir bsw`<br>
+`DON'T BUY = `<br>
+`PRICE RANGE`<br>
+`Ftm 0.97 -`<br>
+`LUNA 85 - 99`<br>
+`NEARUSDT - 17.9`<br>
+`btc 39800`<br>
+The buy price is always active, so it will buy only if the price goes under the specified threshold.<br>
 The sell price can be bypassed by the bot in case of crashes, imminent liquidations or stop losses, so it isn't absolute and the cryptocurrency may be sold even under the specified threshold.
