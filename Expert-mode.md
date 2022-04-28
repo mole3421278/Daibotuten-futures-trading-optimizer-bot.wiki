@@ -13,6 +13,7 @@ How to use:
 An example (in this case don't buy is without nothing because will be traded only tickers inserted in the buy list, then, even if set stop loss to 12.3%, it won't be respected because the insurance of the exchange will close the position before reaching the value of 12.3% of loss because of the high leverage):
 
 SETTINGS
+
 AMOUNT PER POSITION = 200
 LEVERAGE = 15
 STOP LOSS = 12.3
