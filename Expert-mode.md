@@ -15,24 +15,44 @@ An example (in this case don't buy is without nothing because will be traded onl
 SETTINGS
 
 AMOUNT PER POSITION = 200
+
 LEVERAGE = 15
+
 STOP LOSS = 12.3
+
 TAKE PROFIT = 65
+
 BUY = avax mir bsw
+
 DON'T BUY = 
+
 PRICE RANGE
+
+
+
 
 another example (in this case every ticker will be traded, but not FTMUSDT):
+
 SETTINGS
+
 AMOUNT PER POSITION = 30
+
 LEVERAGE = 12
+
 STOP LOSS = 1.3
+
 TAKE PROFIT = 35
+
 BUY = 
+
 DON'T BUY = FTM
+
 PRICE RANGE
 
+
+
 under the section PRICE RANGE, set the prices for specific cryptocurrencies (one crypto for each line) to buy only below the specified price and to sell only above the same specified price or another one.
+
 Examples of different use cases:
 Avax 80 - 85
 to buy Avax only if its price is under 80 usdt and to sell it only if its price is over 85 usdt
